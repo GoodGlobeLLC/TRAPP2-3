@@ -1,6 +1,6 @@
 {
   "ticker": "PENN",
-  "fetchedAt": "2026-11-23T17:45:51.898186Z",
+  "fetchedAt": "2026-11-30T18:57:24.019549Z",
   "people": [
     {
       "qid": "Q8018403",
@@ -14,13 +14,13 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/William%20Shippen%20-%20by%20Charles%20Willson%20Peale%20after%20a%20portrait%20by%20Gilbert%20Stuart.jpg",
         "occupations": [
-          "physician",
           "military physician",
-          "university teacher"
+          "university teacher",
+          "physician"
         ],
         "education": [
-          "Princeton University",
           "University of Edinburgh",
+          "Princeton University",
           "West Nottingham Academy"
         ],
         "employers": [
@@ -53,9 +53,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Siffrein%20Duplessis%20-%20Benjamin%20Franklin%20-%20Google%20Art%20Project.jpg",
         "occupations": [
           "polymath",
+          "diplomat",
           "politician",
-          "writer",
-          "diplomat"
+          "writer"
         ],
         "education": [
           "Boston Latin School"

@@ -1,6 +1,6 @@
 {
   "ticker": "RYAAY",
-  "fetchedAt": "2026-11-23T17:45:51.906078Z",
+  "fetchedAt": "2026-11-30T18:57:24.026843Z",
   "people": [
     {
       "qid": "Q137910641",
@@ -43,9 +43,9 @@
           "financier"
         ],
         "education": [
+          "Harvard Law School",
           "University High School",
-          "University of Washington Michael G. Foster School of Business",
-          "Harvard Law School"
+          "University of Washington Michael G. Foster School of Business"
         ],
         "employers": [
           {

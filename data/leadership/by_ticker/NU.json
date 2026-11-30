@@ -1,6 +1,6 @@
 {
   "ticker": "NU",
-  "fetchedAt": "2026-11-23T17:45:51.891996Z",
+  "fetchedAt": "2026-11-30T18:57:24.012534Z",
   "people": [
     {
       "qid": "Q6914927",
@@ -18,8 +18,8 @@
           "economist"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Hofstra University"
+          "Hofstra University",
+          "University of Pennsylvania"
         ],
         "employers": [
           {
