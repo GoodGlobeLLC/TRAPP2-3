@@ -1,6 +1,6 @@
 {
   "ticker": "LMND",
-  "fetchedAt": "2026-11-23T15:40:55.036190Z",
+  "fetchedAt": "2026-11-30T16:34:31.483616Z",
   "people": [
     {
       "qid": "Q104243795",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "co-founder"
+          "co-founder",
+          "chief executive officer"
         ],
         "education": [],
         "employers": [

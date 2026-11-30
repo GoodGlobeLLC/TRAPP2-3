@@ -1,6 +1,6 @@
 {
   "ticker": "JEF",
-  "fetchedAt": "2026-11-23T15:40:55.032972Z",
+  "fetchedAt": "2026-11-30T16:34:31.479897Z",
   "people": [
     {
       "qid": "Q7323856",
@@ -19,10 +19,10 @@
           "chief executive officer"
         ],
         "education": [
-          "Stanford University",
+          "University of Rochester",
           "Pascack Hills High School",
           "Stanford Graduate School of Business",
-          "University of Rochester"
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
