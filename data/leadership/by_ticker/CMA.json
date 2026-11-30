@@ -1,6 +1,6 @@
 {
   "ticker": "CMA",
-  "fetchedAt": "2026-11-23T14:02:03.958206Z",
+  "fetchedAt": "2026-11-30T15:02:31.629519Z",
   "people": [
     {
       "qid": "Q128672",
@@ -14,8 +14,8 @@
         "birthPlace": "Amherst",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chas%20Tupper%20-%20GG%20Bain.jpg",
         "occupations": [
-          "diplomat",
           "politician",
+          "diplomat",
           "lawyer",
           "physician"
         ],
@@ -141,10 +141,10 @@
         "birthPlace": "Harbour Grace",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20George%20Roddick.png",
         "occupations": [
-          "university teacher",
           "surgeon",
-          "politician",
+          "university teacher",
           "dean",
+          "politician",
           "physician"
         ],
         "education": [
@@ -372,8 +372,8 @@
         "birthPlace": "Inverness",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Alexander%20Grant.jpg",
         "occupations": [
-          "politician",
-          "physician"
+          "physician",
+          "politician"
         ],
         "education": [],
         "employers": [],
@@ -569,9 +569,9 @@
         "occupations": [
           "banker",
           "surgeon",
-          "politician",
           "physician",
-          "writer"
+          "writer",
+          "politician"
         ],
         "education": [
           "McGill University"
@@ -623,8 +623,8 @@
         "birthPlace": "Quebec City",
         "image": null,
         "occupations": [
-          "university teacher",
-          "physician"
+          "physician",
+          "university teacher"
         ],
         "education": [
           "McGill University"
@@ -645,8 +645,8 @@
         "birthPlace": "Winnipeg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/F%20Gigi%20Osler%2C%20Canadian%20Medical%20Association.jpg",
         "occupations": [
-          "university teacher",
           "surgeon",
+          "university teacher",
           "physician"
         ],
         "education": [

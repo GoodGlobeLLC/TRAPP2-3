@@ -8,22 +8,32 @@
     "children's writer",
     "film producer",
     "journalist",
-    "political scientist",
-    "university teacher",
-    "historian",
-    "businessperson",
     "entrepreneur",
-    "writer"
+    "writer",
+    "businessperson",
+    "university teacher",
+    "political scientist",
+    "historian"
   ],
   "education": [
-    "Sidwell Friends School",
-    "Robert F. Wagner Graduate School of Public Service",
     "University College, Oxford",
-    "Stanford University",
     "Mann Arts and Science Magnet Middle School",
-    "Columbia University Mailman School of Public Health"
+    "Columbia University Mailman School of Public Health",
+    "Stanford University",
+    "Sidwell Friends School",
+    "Robert F. Wagner Graduate School of Public Service"
   ],
   "employers": [
+    {
+      "company": "New York University",
+      "start": "2010-01-01",
+      "end": null
+    },
+    {
+      "company": "NBC",
+      "start": "2011-11-01",
+      "end": "2014-08-01"
+    },
     {
       "company": "Clinton Foundation",
       "start": "2011-01-01",
@@ -47,16 +57,6 @@
     {
       "company": "Columbia University Mailman School of Public Health",
       "start": "2012-01-01",
-      "end": null
-    },
-    {
-      "company": "NBC",
-      "start": "2011-11-01",
-      "end": "2014-08-01"
-    },
-    {
-      "company": "New York University",
-      "start": "2010-01-01",
       "end": null
     }
   ],

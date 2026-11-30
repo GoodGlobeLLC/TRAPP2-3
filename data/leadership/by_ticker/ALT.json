@@ -1,6 +1,6 @@
 {
   "ticker": "ALT",
-  "fetchedAt": "2026-11-23T14:02:03.950795Z",
+  "fetchedAt": "2026-11-30T15:02:31.622858Z",
   "people": [
     {
       "qid": "Q141732725",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [],
         "employers": [
