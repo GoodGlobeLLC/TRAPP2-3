@@ -1,21 +1,21 @@
 {
   "ticker": "BOOM",
-  "qid": "Q4943376",
-  "fetchedAt": "2026-11-01T08:50:00.359873Z",
+  "qid": "Q4819798",
+  "fetchedAt": "2026-12-01T18:54:22.363760Z",
   "source": "wikidata",
-  "name": "Boom! Studios",
-  "description": "American comic book and graphic novel publisher",
-  "website": "http://www.boom-studios.com",
+  "name": "AudioBoom",
+  "description": "podcasting platform",
+  "website": "https://audioboom.com/",
   "isin": null,
-  "inception": "2005-01-01",
+  "inception": "2009-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": "Los Angeles",
+  "headquarters": "London",
   "executives": [],
   "board": [],
   "founders": [
     {
-      "name": "Ross Richie"
+      "name": "Mark Rock"
     }
   ],
   "products": [],

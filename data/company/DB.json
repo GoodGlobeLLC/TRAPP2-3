@@ -1,7 +1,7 @@
 {
   "ticker": "DB",
   "qid": "Q9322",
-  "fetchedAt": "2026-11-01T08:58:12.924804Z",
+  "fetchedAt": "2026-12-01T19:08:45.318549Z",
   "source": "wikidata",
   "name": "Deutsche Bahn",
   "description": "German logistics company",
@@ -9,7 +9,7 @@
   "isin": null,
   "inception": "1994-01-01",
   "employees": 336990,
-  "industry": "rail transport",
+  "industry": "logistics",
   "headquarters": "BahnTower",
   "executives": [],
   "board": [

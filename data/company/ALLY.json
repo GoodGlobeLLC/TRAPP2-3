@@ -1,7 +1,7 @@
 {
   "ticker": "ALLY",
   "qid": "Q2032800",
-  "fetchedAt": "2026-11-01T08:39:17.147528Z",
+  "fetchedAt": "2026-12-01T18:39:52.571079Z",
   "source": "wikidata",
   "name": "Ally Financial",
   "description": "American financial services company",
@@ -10,7 +10,7 @@
   "inception": "1919-01-01",
   "employees": null,
   "industry": "Consumer Lending",
-  "headquarters": "Detroit",
+  "headquarters": "New York City",
   "executives": [],
   "board": [],
   "founders": [],

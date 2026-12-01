@@ -1,7 +1,7 @@
 {
   "ticker": "BB",
   "qid": "Q502121",
-  "fetchedAt": "2026-11-01T08:46:44.057946Z",
+  "fetchedAt": "2026-12-01T18:51:31.451776Z",
   "source": "wikidata",
   "name": "BlackBerry",
   "description": "enterprise software and the Internet of things company",
@@ -25,13 +25,13 @@
   ],
   "products": [
     {
-      "name": "software"
-    },
-    {
       "name": "telecommunications device"
     },
     {
       "name": "mobile phone"
+    },
+    {
+      "name": "software"
     }
   ],
   "countries": []

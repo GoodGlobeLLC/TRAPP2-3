@@ -1,7 +1,7 @@
 {
   "ticker": "BLNK",
   "qid": "Q62065645",
-  "fetchedAt": "2026-11-01T08:48:55.710340Z",
+  "fetchedAt": "2026-12-01T18:53:06.281764Z",
   "source": "wikidata",
   "name": "Blink",
   "description": "electric car charger network in the United States, Uk, Ireland, Greece, Belgium",
@@ -10,20 +10,20 @@
   "inception": "2009-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": "Miami Beach",
+  "headquarters": "Florida",
   "executives": [],
   "board": [],
   "founders": [],
   "products": [],
   "countries": [
     {
-      "name": "Greece"
+      "name": "Ireland"
     },
     {
       "name": "United Kingdom"
     },
     {
-      "name": "Ireland"
+      "name": "Greece"
     },
     {
       "name": "Belgium"

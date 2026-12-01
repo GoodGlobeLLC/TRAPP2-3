@@ -1,7 +1,7 @@
 {
   "ticker": "CHRS",
   "qid": "Q141592967",
-  "fetchedAt": "2026-11-01T08:53:11.238901Z",
+  "fetchedAt": "2026-12-01T19:02:30.860568Z",
   "source": "wikidata",
   "name": "Cultural Heritage Research Services",
   "description": "archaeological research and historic preservation firm",
@@ -9,7 +9,7 @@
   "isin": null,
   "inception": "1981-01-01",
   "employees": null,
-  "industry": "archaeology",
+  "industry": "cultural resources management",
   "headquarters": null,
   "executives": [],
   "board": [],
