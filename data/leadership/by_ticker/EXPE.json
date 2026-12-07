@@ -1,6 +1,6 @@
 {
   "ticker": "EXPE",
-  "fetchedAt": "2026-11-30T15:02:31.635171Z",
+  "fetchedAt": "2026-12-07T14:39:49.366796Z",
   "people": [
     {
       "qid": "Q115614624",
@@ -50,19 +50,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Diller%20Shankbone%20Metropolitan%20Opera%202009.jpg",
         "occupations": [
           "film producer",
-          "entrepreneur",
-          "business executive"
+          "business executive",
+          "entrepreneur"
         ],
         "education": [
-          "Beverly Hills High School",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Beverly Hills High School"
         ],
         "employers": [
-          {
-            "company": "William Morris Agency",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Paramount Pictures",
             "start": null,
@@ -70,6 +65,11 @@
           },
           {
             "company": "American Broadcasting Company",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "William Morris Agency",
             "start": null,
             "end": null
           }
@@ -178,9 +178,9 @@
         "birthPlace": "Los Alamos",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Guillaume%20Pousaz%20%26%20Alexandr%20Wang%20-%20The%20Grove%202022%20%28Wang%20crop%29.jpg",
         "occupations": [
-          "entrepreneur",
           "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "entrepreneur"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -202,8 +202,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Brown University",
@@ -246,8 +246,8 @@
         "birthPlace": "Malibu",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Von%20Furstenberg%20-profile.jpg",
         "occupations": [
-          "businessperson",
-          "socialite"
+          "socialite",
+          "businessperson"
         ],
         "education": [
           "Brown University"
@@ -269,19 +269,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Diller%20Shankbone%20Metropolitan%20Opera%202009.jpg",
         "occupations": [
           "film producer",
-          "entrepreneur",
-          "business executive"
+          "business executive",
+          "entrepreneur"
         ],
         "education": [
-          "Beverly Hills High School",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Beverly Hills High School"
         ],
         "employers": [
-          {
-            "company": "William Morris Agency",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Paramount Pictures",
             "start": null,
@@ -289,6 +284,11 @@
           },
           {
             "company": "American Broadcasting Company",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "William Morris Agency",
             "start": null,
             "end": null
           }
@@ -308,34 +308,34 @@
         "birthPlace": "Little Rock",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chelsea%20Clinton%20at%20the%20British%20Embassy%20in%20Washington%2C%20D.C.%20on%20January%208%2C%202024%20%28cropped%29.jpg",
         "occupations": [
-          "children's writer",
           "film producer",
-          "journalist",
-          "entrepreneur",
-          "writer",
-          "businessperson",
-          "university teacher",
+          "children's writer",
           "political scientist",
-          "historian"
+          "journalist",
+          "historian",
+          "entrepreneur",
+          "university teacher",
+          "businessperson",
+          "writer"
         ],
         "education": [
-          "University College, Oxford",
-          "Mann Arts and Science Magnet Middle School",
-          "Columbia University Mailman School of Public Health",
-          "Stanford University",
           "Sidwell Friends School",
-          "Robert F. Wagner Graduate School of Public Service"
+          "Robert F. Wagner Graduate School of Public Service",
+          "University College, Oxford",
+          "Stanford University",
+          "Mann Arts and Science Magnet Middle School",
+          "Columbia University Mailman School of Public Health"
         ],
         "employers": [
           {
-            "company": "New York University",
-            "start": "2010-01-01",
+            "company": "Expedia Group",
+            "start": "2017-03-01",
             "end": null
           },
           {
-            "company": "NBC",
-            "start": "2011-11-01",
-            "end": "2014-08-01"
+            "company": "Columbia University Mailman School of Public Health",
+            "start": "2012-01-01",
+            "end": null
           },
           {
             "company": "Clinton Foundation",
@@ -353,14 +353,14 @@
             "end": null
           },
           {
-            "company": "Expedia Group",
-            "start": "2017-03-01",
+            "company": "New York University",
+            "start": "2010-01-01",
             "end": null
           },
           {
-            "company": "Columbia University Mailman School of Public Health",
-            "start": "2012-01-01",
-            "end": null
+            "company": "NBC",
+            "start": "2011-11-01",
+            "end": "2014-08-01"
           }
         ],
         "positions": []

@@ -1,6 +1,6 @@
 {
   "ticker": "BB",
-  "fetchedAt": "2026-11-30T15:02:31.625264Z",
+  "fetchedAt": "2026-12-07T14:39:49.358663Z",
   "people": [
     {
       "qid": "Q6256206",
@@ -18,10 +18,10 @@
           "chief executive officer"
         ],
         "education": [
+          "California Institute of Technology",
           "Brown University",
           "Northfield Mount Hermon School",
-          "La Salle College",
-          "California Institute of Technology"
+          "La Salle College"
         ],
         "employers": [
           {

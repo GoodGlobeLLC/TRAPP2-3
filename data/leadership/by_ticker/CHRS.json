@@ -1,6 +1,6 @@
 {
   "ticker": "CHRS",
-  "fetchedAt": "2026-11-30T15:02:31.628606Z",
+  "fetchedAt": "2026-12-07T14:39:49.361516Z",
   "people": [
     {
       "qid": "Q141592937",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "researcher",
-          "archaeologist"
+          "archaeologist",
+          "researcher"
         ],
         "education": [
           "Temple University",

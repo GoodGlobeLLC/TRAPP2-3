@@ -5,12 +5,12 @@
   "birthPlace": null,
   "image": null,
   "occupations": [
-    "lawyer",
-    "entrepreneur"
+    "entrepreneur",
+    "lawyer"
   ],
   "education": [
-    "New York University School of Law",
-    "Cornell University"
+    "Cornell University",
+    "New York University School of Law"
   ],
   "employers": [
     {
@@ -92,6 +92,12 @@
       "end": "2018-01-01"
     },
     {
+      "title": "member of the board of trustees",
+      "company": null,
+      "start": null,
+      "end": null
+    },
+    {
       "title": "chief administrative officer",
       "company": null,
       "start": "2010-01-01",
@@ -102,12 +108,6 @@
       "company": null,
       "start": "2009-01-01",
       "end": "2010-01-01"
-    },
-    {
-      "title": "member of the board of trustees",
-      "company": null,
-      "start": null,
-      "end": null
     }
   ],
   "currentTickers": [

@@ -1,6 +1,6 @@
 {
   "ticker": "CHWY",
-  "fetchedAt": "2026-11-30T15:02:31.629044Z",
+  "fetchedAt": "2026-12-07T14:39:49.361927Z",
   "people": [
     {
       "qid": "Q99691919",
@@ -17,9 +17,9 @@
           "chief executive officer"
         ],
         "education": [
-          "I. K. Gujral Punjab Technical University",
           "Booth School of Business",
-          "University of Texas at Austin"
+          "University of Texas at Austin",
+          "I. K. Gujral Punjab Technical University"
         ],
         "employers": [
           {
@@ -39,7 +39,7 @@
       "career": {
         "qid": "Q55114633",
         "name": "Ryan Cohen",
-        "dateOfBirth": null,
+        "dateOfBirth": "1986-01-01",
         "birthPlace": "Montreal",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ryan%20Cohen%202019.jpg",
         "occupations": [
