@@ -1,6 +1,6 @@
 {
   "ticker": "HTZ",
-  "fetchedAt": "2026-12-07T16:39:55.689467Z",
+  "fetchedAt": "2026-12-14T22:05:02.453961Z",
   "people": [
     {
       "qid": "Q6377142",
@@ -41,9 +41,9 @@
           "business executive"
         ],
         "education": [
+          "Booth School of Business",
           "Columbia University",
-          "University of Chicago",
-          "Booth School of Business"
+          "University of Chicago"
         ],
         "employers": [],
         "positions": []

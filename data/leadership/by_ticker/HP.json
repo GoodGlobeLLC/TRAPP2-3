@@ -1,6 +1,6 @@
 {
   "ticker": "HP",
-  "fetchedAt": "2026-12-07T16:39:55.688721Z",
+  "fetchedAt": "2026-12-14T22:05:02.453088Z",
   "people": [
     {
       "qid": "Q73185799",
@@ -101,7 +101,7 @@
         "qid": "Q18379146",
         "name": "Bruce Broussard",
         "dateOfBirth": "1963-01-01",
-        "birthPlace": null,
+        "birthPlace": "Hamilton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/President%20Trump%20Delivers%20Remarks%20on%20Protecting%20Seniors%20with%20Diabetes%20%2849942093502%29%20%28cropped%29.jpg",
         "occupations": [
           "businessperson"
@@ -271,9 +271,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Iowa",
           "John F. Kennedy School of Government",
-          "Harvard Law School",
-          "University of Iowa"
+          "Harvard Law School"
         ],
         "employers": [],
         "positions": []
@@ -314,8 +314,8 @@
         "birthPlace": "Mumbai",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Subra%20Suresh%2C%20Director%20of%20the%20National%20Science%20Foundation.jpg",
         "occupations": [
-          "university teacher",
-          "engineer"
+          "engineer",
+          "university teacher"
         ],
         "education": [
           "Iowa State University",
@@ -324,6 +324,11 @@
         ],
         "employers": [
           {
+            "company": "Carnegie Mellon University",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Nanyang Technological University",
             "start": null,
             "end": null
@@ -331,11 +336,6 @@
           {
             "company": "Singapore Management University",
             "start": "2018-01-01",
-            "end": null
-          },
-          {
-            "company": "Carnegie Mellon University",
-            "start": null,
             "end": null
           },
           {
@@ -359,9 +359,9 @@
         "birthPlace": "Pueblo",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David-Packard-DepSecDef.jpg",
         "occupations": [
+          "computer scientist",
           "entrepreneur",
-          "engineer",
-          "computer scientist"
+          "engineer"
         ],
         "education": [
           "Stanford University",

@@ -5,8 +5,8 @@
   "birthPlace": "Mumbai",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Subra%20Suresh%2C%20Director%20of%20the%20National%20Science%20Foundation.jpg",
   "occupations": [
-    "university teacher",
-    "engineer"
+    "engineer",
+    "university teacher"
   ],
   "education": [
     "Iowa State University",
@@ -15,6 +15,11 @@
   ],
   "employers": [
     {
+      "company": "Carnegie Mellon University",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "Nanyang Technological University",
       "start": null,
       "end": null
@@ -22,11 +27,6 @@
     {
       "company": "Singapore Management University",
       "start": "2018-01-01",
-      "end": null
-    },
-    {
-      "company": "Carnegie Mellon University",
-      "start": null,
       "end": null
     },
     {
