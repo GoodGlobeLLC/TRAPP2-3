@@ -1,6 +1,6 @@
 {
   "ticker": "CMA",
-  "fetchedAt": "2026-12-07T14:39:49.362353Z",
+  "fetchedAt": "2026-12-14T20:26:41.293745Z",
   "people": [
     {
       "qid": "Q55259271",
@@ -80,10 +80,10 @@
           "cardiologist"
         ],
         "education": [
-          "University of New Brunswick",
-          "Dalhousie University",
           "Nackawic Senior High School",
-          "Queen's University"
+          "Queen's University",
+          "University of New Brunswick",
+          "Dalhousie University"
         ],
         "employers": [],
         "positions": [
@@ -108,12 +108,12 @@
         "birthPlace": "Hamilton",
         "image": null,
         "occupations": [
-          "journalist",
-          "physician"
+          "physician",
+          "journalist"
         ],
         "education": [
-          "University of Sydney",
-          "University of Edinburgh"
+          "University of Edinburgh",
+          "University of Sydney"
         ],
         "employers": [
           {
@@ -233,8 +233,8 @@
         "birthPlace": "Quebec City",
         "image": null,
         "occupations": [
-          "university teacher",
-          "physician"
+          "physician",
+          "university teacher"
         ],
         "education": [
           "McGill University"
@@ -255,8 +255,8 @@
         "birthPlace": "Winnipeg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/F%20Gigi%20Osler%2C%20Canadian%20Medical%20Association.jpg",
         "occupations": [
-          "university teacher",
           "surgeon",
+          "university teacher",
           "physician"
         ],
         "education": [
@@ -291,8 +291,8 @@
         "birthPlace": "Montreal",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Gingras%20DHC%20006%20000027.jpg",
         "occupations": [
-          "neurosurgeon",
-          "physician"
+          "physician",
+          "neurosurgeon"
         ],
         "education": [
           "Universit\u00e9 de Montr\u00e9al"
@@ -320,8 +320,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Dr.%20Duncan%20Graham.jpg",
         "occupations": [
-          "physician",
-          "pathologist"
+          "pathologist",
+          "physician"
         ],
         "education": [
           "University of Toronto"
@@ -449,9 +449,9 @@
         "occupations": [
           "banker",
           "surgeon",
+          "politician",
           "physician",
-          "writer",
-          "politician"
+          "writer"
         ],
         "education": [
           "McGill University"
@@ -504,9 +504,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20George%20Roddick.png",
         "occupations": [
           "surgeon",
+          "dean",
           "university teacher",
           "physician",
-          "dean",
           "politician"
         ],
         "education": [
@@ -625,9 +625,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chas%20Tupper%20-%20GG%20Bain.jpg",
         "occupations": [
           "diplomat",
-          "physician",
           "politician",
-          "lawyer"
+          "lawyer",
+          "physician"
         ],
         "education": [
           "University of Edinburgh Medical School"

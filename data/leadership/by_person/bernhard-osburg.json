@@ -5,10 +5,10 @@
   "birthPlace": "Duisburg",
   "image": null,
   "occupations": [
-    "manager",
-    "mechanical engineer",
     "executive",
-    "joiner"
+    "joiner",
+    "manager",
+    "mechanical engineer"
   ],
   "education": [],
   "employers": [],

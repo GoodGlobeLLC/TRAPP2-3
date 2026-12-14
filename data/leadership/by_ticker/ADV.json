@@ -1,6 +1,6 @@
 {
   "ticker": "ADV",
-  "fetchedAt": "2026-12-07T14:39:49.355087Z",
+  "fetchedAt": "2026-12-14T20:26:41.285800Z",
   "people": [
     {
       "qid": "Q18207172",
@@ -11,12 +11,12 @@
         "qid": "Q18207172",
         "name": "Lisa Su",
         "dateOfBirth": "1969-11-07",
-        "birthPlace": "Tainan County",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SXSW-2024-alih-OB7A0861-Lisa%20Su.jpg",
         "occupations": [
-          "entrepreneur",
           "electrical engineer",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "Massachusetts Institute of Technology"
@@ -268,12 +268,12 @@
         "qid": "Q18207172",
         "name": "Lisa Su",
         "dateOfBirth": "1969-11-07",
-        "birthPlace": "Tainan County",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SXSW-2024-alih-OB7A0861-Lisa%20Su.jpg",
         "occupations": [
-          "entrepreneur",
           "electrical engineer",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "Massachusetts Institute of Technology"

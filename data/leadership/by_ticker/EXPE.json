@@ -1,6 +1,6 @@
 {
   "ticker": "EXPE",
-  "fetchedAt": "2026-12-07T14:39:49.366796Z",
+  "fetchedAt": "2026-12-14T20:26:41.299176Z",
   "people": [
     {
       "qid": "Q115614624",
@@ -178,9 +178,9 @@
         "birthPlace": "Los Alamos",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Guillaume%20Pousaz%20%26%20Alexandr%20Wang%20-%20The%20Grove%202022%20%28Wang%20crop%29.jpg",
         "occupations": [
-          "businessperson",
           "computer scientist",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -308,35 +308,25 @@
         "birthPlace": "Little Rock",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chelsea%20Clinton%20at%20the%20British%20Embassy%20in%20Washington%2C%20D.C.%20on%20January%208%2C%202024%20%28cropped%29.jpg",
         "occupations": [
-          "film producer",
           "children's writer",
-          "political scientist",
+          "film producer",
           "journalist",
-          "historian",
-          "entrepreneur",
           "university teacher",
+          "political scientist",
+          "historian",
           "businessperson",
+          "entrepreneur",
           "writer"
         ],
         "education": [
           "Sidwell Friends School",
           "Robert F. Wagner Graduate School of Public Service",
           "University College, Oxford",
-          "Stanford University",
           "Mann Arts and Science Magnet Middle School",
-          "Columbia University Mailman School of Public Health"
+          "Columbia University Mailman School of Public Health",
+          "Stanford University"
         ],
         "employers": [
-          {
-            "company": "Expedia Group",
-            "start": "2017-03-01",
-            "end": null
-          },
-          {
-            "company": "Columbia University Mailman School of Public Health",
-            "start": "2012-01-01",
-            "end": null
-          },
           {
             "company": "Clinton Foundation",
             "start": "2011-01-01",
@@ -350,6 +340,16 @@
           {
             "company": "Avenue Capital Group",
             "start": "2006-01-01",
+            "end": null
+          },
+          {
+            "company": "Expedia Group",
+            "start": "2017-03-01",
+            "end": null
+          },
+          {
+            "company": "Columbia University Mailman School of Public Health",
+            "start": "2012-01-01",
             "end": null
           },
           {
