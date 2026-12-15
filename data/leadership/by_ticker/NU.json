@@ -1,6 +1,6 @@
 {
   "ticker": "NU",
-  "fetchedAt": "2026-12-07T19:08:00.620124Z",
+  "fetchedAt": "2026-12-15T01:01:27.210340Z",
   "people": [
     {
       "qid": "Q6914927",
@@ -14,8 +14,8 @@
         "birthPlace": "Newark",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Morton%20Schapiro%2C%20Meet%20Northwestern%E2%80%99s%20New%20President.jpg",
         "occupations": [
-          "economist",
-          "university teacher"
+          "university teacher",
+          "economist"
         ],
         "education": [
           "University of Pennsylvania",

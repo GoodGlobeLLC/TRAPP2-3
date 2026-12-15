@@ -1,6 +1,6 @@
 {
   "ticker": "SQ",
-  "fetchedAt": "2026-12-07T19:08:00.624084Z",
+  "fetchedAt": "2026-12-15T01:01:27.229474Z",
   "people": [
     {
       "qid": "Q5577535",
@@ -45,7 +45,7 @@
         "qid": "Q126519099",
         "name": "Peter Seah Lim Huat",
         "dateOfBirth": "1947-01-01",
-        "birthPlace": null,
+        "birthPlace": "Colony of Singapore",
         "image": null,
         "occupations": [
           "business executive"
