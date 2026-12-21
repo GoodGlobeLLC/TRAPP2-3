@@ -1,6 +1,6 @@
 {
   "ticker": "BIDU",
-  "fetchedAt": "2026-12-14T20:26:41.289911Z",
+  "fetchedAt": "2026-12-21T11:33:03.484869Z",
   "people": [
     {
       "qid": "Q92985",
@@ -18,8 +18,8 @@
           "inventor",
           "software developer",
           "computer scientist",
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "University at Buffalo",

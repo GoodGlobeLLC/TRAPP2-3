@@ -1,6 +1,6 @@
 {
   "ticker": "DEO",
-  "fetchedAt": "2026-12-14T20:26:41.296344Z",
+  "fetchedAt": "2026-12-21T11:33:03.487230Z",
   "people": [
     {
       "qid": "Q16732482",
@@ -38,12 +38,17 @@
           "businessperson"
         ],
         "education": [
-          "ESADE Business School",
-          "University of Miami",
           "ESADE",
-          "University of Barcelona"
+          "University of Barcelona",
+          "ESADE Business School",
+          "University of Miami"
         ],
         "employers": [
+          {
+            "company": "Bacardi",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Desigual",
             "start": "2014-01-01",
@@ -57,11 +62,6 @@
           {
             "company": "Diageo",
             "start": "2016-01-01",
-            "end": null
-          },
-          {
-            "company": "Bacardi",
-            "start": null,
             "end": null
           },
           {

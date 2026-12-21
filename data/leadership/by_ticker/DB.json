@@ -1,6 +1,6 @@
 {
   "ticker": "DB",
-  "fetchedAt": "2026-12-14T20:26:41.296035Z",
+  "fetchedAt": "2026-12-21T11:33:03.487115Z",
   "people": [
     {
       "qid": "Q136823654",
@@ -14,10 +14,10 @@
         "birthPlace": "Duisburg",
         "image": null,
         "occupations": [
-          "executive",
-          "joiner",
           "manager",
-          "mechanical engineer"
+          "mechanical engineer",
+          "executive",
+          "joiner"
         ],
         "education": [],
         "employers": [],

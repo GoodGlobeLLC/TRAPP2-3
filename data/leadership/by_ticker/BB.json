@@ -1,6 +1,6 @@
 {
   "ticker": "BB",
-  "fetchedAt": "2026-12-14T20:26:41.289445Z",
+  "fetchedAt": "2026-12-21T11:33:03.484722Z",
   "people": [
     {
       "qid": "Q6256206",
@@ -19,9 +19,9 @@
         ],
         "education": [
           "California Institute of Technology",
-          "Brown University",
           "Northfield Mount Hermon School",
-          "La Salle College"
+          "La Salle College",
+          "Brown University"
         ],
         "employers": [
           {

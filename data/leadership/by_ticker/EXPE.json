@@ -1,6 +1,6 @@
 {
   "ticker": "EXPE",
-  "fetchedAt": "2026-12-14T20:26:41.299176Z",
+  "fetchedAt": "2026-12-21T11:33:03.487869Z",
   "people": [
     {
       "qid": "Q115614624",
@@ -50,8 +50,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Diller%20Shankbone%20Metropolitan%20Opera%202009.jpg",
         "occupations": [
           "film producer",
-          "business executive",
-          "entrepreneur"
+          "entrepreneur",
+          "business executive"
         ],
         "education": [
           "University of California, Los Angeles",
@@ -159,8 +159,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Brown University",
-          "George Washington University Law School"
+          "George Washington University Law School",
+          "Brown University"
         ],
         "employers": [],
         "positions": []
@@ -202,8 +202,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Brown University",
@@ -269,8 +269,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Diller%20Shankbone%20Metropolitan%20Opera%202009.jpg",
         "occupations": [
           "film producer",
-          "business executive",
-          "entrepreneur"
+          "entrepreneur",
+          "business executive"
         ],
         "education": [
           "University of California, Los Angeles",
@@ -312,19 +312,19 @@
           "film producer",
           "journalist",
           "university teacher",
+          "entrepreneur",
           "political scientist",
           "historian",
           "businessperson",
-          "entrepreneur",
           "writer"
         ],
         "education": [
           "Sidwell Friends School",
           "Robert F. Wagner Graduate School of Public Service",
           "University College, Oxford",
+          "Stanford University",
           "Mann Arts and Science Magnet Middle School",
-          "Columbia University Mailman School of Public Health",
-          "Stanford University"
+          "Columbia University Mailman School of Public Health"
         ],
         "employers": [
           {
@@ -336,11 +336,6 @@
             "company": "McKinsey & Company",
             "start": "2003-01-01",
             "end": "2006-01-01"
-          },
-          {
-            "company": "Avenue Capital Group",
-            "start": "2006-01-01",
-            "end": null
           },
           {
             "company": "Expedia Group",
@@ -355,6 +350,11 @@
           {
             "company": "New York University",
             "start": "2010-01-01",
+            "end": null
+          },
+          {
+            "company": "Avenue Capital Group",
+            "start": "2006-01-01",
             "end": null
           },
           {
