@@ -1,6 +1,6 @@
 {
   "ticker": "NEU",
-  "fetchedAt": "2026-12-15T01:01:27.207769Z",
+  "fetchedAt": "2026-12-21T14:38:35.906446Z",
   "people": [
     {
       "qid": "Q6281101",
@@ -19,9 +19,9 @@
           "linguist"
         ],
         "education": [
-          "University of Paris",
+          "Massachusetts Institute of Technology",
           "Saint Joseph University of Beirut",
-          "Massachusetts Institute of Technology"
+          "University of Paris"
         ],
         "employers": [
           {
