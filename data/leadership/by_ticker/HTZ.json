@@ -1,6 +1,6 @@
 {
   "ticker": "HTZ",
-  "fetchedAt": "2026-12-14T22:05:02.453961Z",
+  "fetchedAt": "2026-12-21T12:57:47.871273Z",
   "people": [
     {
       "qid": "Q6377142",
@@ -37,13 +37,13 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "judge",
-          "business executive"
+          "business executive",
+          "judge"
         ],
         "education": [
-          "Booth School of Business",
           "Columbia University",
-          "University of Chicago"
+          "University of Chicago",
+          "Booth School of Business"
         ],
         "employers": [],
         "positions": []

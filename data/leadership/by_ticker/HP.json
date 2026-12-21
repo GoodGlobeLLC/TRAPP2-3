@@ -1,6 +1,6 @@
 {
   "ticker": "HP",
-  "fetchedAt": "2026-12-14T22:05:02.453088Z",
+  "fetchedAt": "2026-12-21T12:57:47.870450Z",
   "people": [
     {
       "qid": "Q73185799",
@@ -40,8 +40,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "The Wharton School"
+          "The Wharton School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -177,8 +177,8 @@
           "banker"
         ],
         "education": [
-          "Radcliffe College",
-          "Harvard University"
+          "Harvard University",
+          "Radcliffe College"
         ],
         "employers": [],
         "positions": [
@@ -204,8 +204,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Harvard Business School",
-          "Princeton University"
+          "Princeton University",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -271,9 +271,9 @@
           "businessperson"
         ],
         "education": [
-          "University of Iowa",
           "John F. Kennedy School of Government",
-          "Harvard Law School"
+          "Harvard Law School",
+          "University of Iowa"
         ],
         "employers": [],
         "positions": []
@@ -324,11 +324,6 @@
         ],
         "employers": [
           {
-            "company": "Carnegie Mellon University",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Nanyang Technological University",
             "start": null,
             "end": null
@@ -336,6 +331,11 @@
           {
             "company": "Singapore Management University",
             "start": "2018-01-01",
+            "end": null
+          },
+          {
+            "company": "Carnegie Mellon University",
+            "start": null,
             "end": null
           },
           {
@@ -359,9 +359,9 @@
         "birthPlace": "Pueblo",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David-Packard-DepSecDef.jpg",
         "occupations": [
-          "computer scientist",
+          "engineer",
           "entrepreneur",
-          "engineer"
+          "computer scientist"
         ],
         "education": [
           "Stanford University",
