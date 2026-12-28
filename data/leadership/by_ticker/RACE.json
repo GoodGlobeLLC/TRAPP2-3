@@ -1,6 +1,6 @@
 {
   "ticker": "RACE",
-  "fetchedAt": "2026-12-21T14:38:35.913249Z",
+  "fetchedAt": "2026-12-28T15:55:53.927642Z",
   "people": [
     {
       "qid": "Q5930408",
@@ -14,8 +14,8 @@
         "birthPlace": "Valladolid",
         "image": null,
         "occupations": [
-          "mathematician",
-          "university teacher"
+          "university teacher",
+          "mathematician"
         ],
         "education": [
           "Colegio de San Jos\u00e9, Valladolid",

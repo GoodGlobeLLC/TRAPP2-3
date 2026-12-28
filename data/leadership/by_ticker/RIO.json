@@ -1,6 +1,6 @@
 {
   "ticker": "RIO",
-  "fetchedAt": "2026-12-21T14:38:35.914407Z",
+  "fetchedAt": "2026-12-28T15:55:53.929139Z",
   "people": [
     {
       "qid": "Q23416859",
@@ -118,8 +118,8 @@
         "occupations": [
           "anatomist",
           "diplomat",
-          "military officer",
           "politician",
+          "military officer",
           "physician"
         ],
         "education": [
@@ -133,12 +133,12 @@
             "end": null
           },
           {
-            "company": "McGill University",
+            "company": "Foreign Office",
             "start": null,
             "end": null
           },
           {
-            "company": "Foreign Office",
+            "company": "McGill University",
             "start": null,
             "end": null
           }
@@ -157,24 +157,6 @@
             "end": "1920-03-15"
           },
           {
-            "title": "ambassador of the United Kingdom to the United States",
-            "company": null,
-            "start": "1922-01-01",
-            "end": "1924-01-01"
-          },
-          {
-            "title": "Member of the Privy Council of the United Kingdom",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "President of the Local Government Board",
-            "company": null,
-            "start": "1918-01-01",
-            "end": "1919-01-01"
-          },
-          {
             "title": "ambassador of the United Kingdom of Great Britain and Ireland to the United States",
             "company": null,
             "start": "1920-01-01",
@@ -191,6 +173,24 @@
             "company": null,
             "start": "1917-10-25",
             "end": "1918-11-25"
+          },
+          {
+            "title": "ambassador of the United Kingdom to the United States",
+            "company": null,
+            "start": "1922-01-01",
+            "end": "1924-01-01"
+          },
+          {
+            "title": "Member of the Privy Council of the United Kingdom",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "President of the Local Government Board",
+            "company": null,
+            "start": "1918-01-01",
+            "end": "1919-01-01"
           }
         ]
       }

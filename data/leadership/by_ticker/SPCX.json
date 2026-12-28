@@ -1,6 +1,6 @@
 {
   "ticker": "SPCX",
-  "fetchedAt": "2026-12-21T14:38:35.917810Z",
+  "fetchedAt": "2026-12-28T15:55:53.933456Z",
   "people": [
     {
       "qid": "Q317521",
@@ -14,16 +14,16 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
-          "technology entrepreneur",
-          "philanthropist",
           "dub actor",
           "programmer",
+          "philanthropist",
+          "technology entrepreneur",
           "financier",
           "investor",
-          "engineer",
+          "entrepreneur",
           "civil servant",
-          "politician",
-          "entrepreneur"
+          "engineer",
+          "politician"
         ],
         "education": [
           "Bryanston High School",
@@ -31,27 +31,12 @@
           "Pretoria Boys High School",
           "Queen's University",
           "The Wharton School",
+          "Stanford University",
           "University of Pretoria",
-          "Smith School of Business",
           "University of Pennsylvania",
-          "Stanford University"
+          "Smith School of Business"
         ],
         "employers": [
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
-          },
-          {
-            "company": "Department of Government Efficiency",
-            "start": "2025-01-20",
-            "end": "2025-05-30"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
           {
             "company": "SolarCity",
             "start": null,
@@ -63,13 +48,28 @@
             "end": "2019-01-01"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "Department of Government Efficiency",
+            "start": "2025-01-20",
+            "end": "2025-05-30"
+          },
+          {
+            "company": "Neuralink",
+            "start": "2016-07-01",
             "end": null
           },
           {
             "company": "Tesla",
             "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           },
           {
@@ -131,8 +131,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jurvetson%202025.jpg",
         "occupations": [
           "business executive",
-          "businessperson",
-          "philanthropist"
+          "philanthropist",
+          "businessperson"
         ],
         "education": [
           "St. Mark's School of Texas",
@@ -197,8 +197,8 @@
         "birthPlace": "Evanston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gwynne%20Shotwell%20at%20pre-launch%20briefing%20for%20CRS-2%20mission%20%28KSC-2013-1704%29.jpg",
         "occupations": [
-          "entrepreneur",
           "businessperson",
+          "entrepreneur",
           "military flight engineer"
         ],
         "education": [
@@ -260,17 +260,17 @@
         "education": [],
         "employers": [
           {
-            "company": "SpaceX",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Mindspeed Technologies",
             "start": null,
             "end": null
           },
           {
             "company": "Broadcom",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "SpaceX",
             "start": null,
             "end": null
           }
@@ -356,16 +356,16 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
-          "technology entrepreneur",
-          "philanthropist",
           "dub actor",
           "programmer",
+          "philanthropist",
+          "technology entrepreneur",
           "financier",
           "investor",
-          "engineer",
+          "entrepreneur",
           "civil servant",
-          "politician",
-          "entrepreneur"
+          "engineer",
+          "politician"
         ],
         "education": [
           "Bryanston High School",
@@ -373,27 +373,12 @@
           "Pretoria Boys High School",
           "Queen's University",
           "The Wharton School",
+          "Stanford University",
           "University of Pretoria",
-          "Smith School of Business",
           "University of Pennsylvania",
-          "Stanford University"
+          "Smith School of Business"
         ],
         "employers": [
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
-          },
-          {
-            "company": "Department of Government Efficiency",
-            "start": "2025-01-20",
-            "end": "2025-05-30"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
           {
             "company": "SolarCity",
             "start": null,
@@ -405,13 +390,28 @@
             "end": "2019-01-01"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "Department of Government Efficiency",
+            "start": "2025-01-20",
+            "end": "2025-05-30"
+          },
+          {
+            "company": "Neuralink",
+            "start": "2016-07-01",
             "end": null
           },
           {
             "company": "Tesla",
             "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           },
           {
@@ -472,16 +472,16 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
-          "technology entrepreneur",
-          "philanthropist",
           "dub actor",
           "programmer",
+          "philanthropist",
+          "technology entrepreneur",
           "financier",
           "investor",
-          "engineer",
+          "entrepreneur",
           "civil servant",
-          "politician",
-          "entrepreneur"
+          "engineer",
+          "politician"
         ],
         "education": [
           "Bryanston High School",
@@ -489,27 +489,12 @@
           "Pretoria Boys High School",
           "Queen's University",
           "The Wharton School",
+          "Stanford University",
           "University of Pretoria",
-          "Smith School of Business",
           "University of Pennsylvania",
-          "Stanford University"
+          "Smith School of Business"
         ],
         "employers": [
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
-          },
-          {
-            "company": "Department of Government Efficiency",
-            "start": "2025-01-20",
-            "end": "2025-05-30"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
           {
             "company": "SolarCity",
             "start": null,
@@ -521,13 +506,28 @@
             "end": "2019-01-01"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "Department of Government Efficiency",
+            "start": "2025-01-20",
+            "end": "2025-05-30"
+          },
+          {
+            "company": "Neuralink",
+            "start": "2016-07-01",
             "end": null
           },
           {
             "company": "Tesla",
             "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           },
           {

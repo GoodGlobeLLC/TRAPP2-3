@@ -1,6 +1,6 @@
 {
   "ticker": "WBA",
-  "fetchedAt": "2026-12-21T14:38:35.922263Z",
+  "fetchedAt": "2026-12-28T15:55:53.939111Z",
   "people": [
     {
       "qid": "Q3497982",
@@ -14,9 +14,9 @@
         "birthPlace": "Pescara",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
+          "engineer",
           "entrepreneur",
           "chief executive officer",
-          "engineer",
           "businessperson"
         ],
         "education": [
@@ -45,8 +45,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Stanford University",
-          "Stony Brook University"
+          "Stony Brook University",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -226,15 +226,15 @@
         "birthPlace": "Detroit",
         "image": null,
         "occupations": [
-          "chemist",
-          "businessperson"
+          "businessperson",
+          "chemist"
         ],
         "education": [
           "Spelman College",
           "Cass Technical High School",
           "Booth School of Business",
-          "Stanford Law School",
           "University of Chicago",
+          "Stanford Law School",
           "University of Pennsylvania"
         ],
         "employers": [
@@ -318,9 +318,9 @@
         "birthPlace": "Pescara",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
+          "engineer",
           "entrepreneur",
           "chief executive officer",
-          "engineer",
           "businessperson"
         ],
         "education": [
