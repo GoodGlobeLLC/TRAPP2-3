@@ -1,6 +1,6 @@
 {
   "ticker": "CMA",
-  "fetchedAt": "2026-12-21T11:33:03.486211Z",
+  "fetchedAt": "2026-12-28T12:50:29.968070Z",
   "people": [
     {
       "qid": "Q55259271",
@@ -233,8 +233,8 @@
         "birthPlace": "Quebec City",
         "image": null,
         "occupations": [
-          "university teacher",
-          "physician"
+          "physician",
+          "university teacher"
         ],
         "education": [
           "McGill University"
@@ -361,8 +361,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "politician",
-          "physician"
+          "physician",
+          "politician"
         ],
         "education": [
           "University of Edinburgh"
@@ -523,9 +523,9 @@
         "occupations": [
           "university teacher",
           "surgeon",
-          "dean",
+          "physician",
           "politician",
-          "physician"
+          "dean"
         ],
         "education": [
           "Nova Scotia Teachers College",
@@ -572,9 +572,9 @@
         "birthPlace": "Corfu",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Duke%20of%20Edinburgh%2033%20Allan%20Warren.jpg",
         "occupations": [
-          "polo player",
           "naval officer",
           "prince consort",
+          "polo player",
           "military officer"
         ],
         "education": [
@@ -642,10 +642,10 @@
         "birthPlace": "Amherst",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chas%20Tupper%20-%20GG%20Bain.jpg",
         "occupations": [
-          "politician",
-          "physician",
           "diplomat",
-          "lawyer"
+          "lawyer",
+          "politician",
+          "physician"
         ],
         "education": [
           "University of Edinburgh Medical School"

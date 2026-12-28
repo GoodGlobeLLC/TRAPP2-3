@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T14:38:35.941632Z",
+  "generatedAt": "2026-12-28T12:50:29.976885Z",
   "totalPeople": 185,
   "totalTickers": 49,
-  "lastRangeFilter": "N-Z",
-  "thisRunPeople": 51,
-  "thisRunTickers": 109,
+  "lastRangeFilter": "A-G",
+  "thisRunPeople": 72,
+  "thisRunTickers": 85,
   "index": [
     {
       "qid": "Q370191",
@@ -662,7 +662,7 @@
         "CHWY"
       ],
       "positionsCount": 0,
-      "employersCount": 2
+      "employersCount": 1
     },
     {
       "qid": "Q5621289",
@@ -1864,7 +1864,7 @@
         "EXPE"
       ],
       "positionsCount": 0,
-      "employersCount": 4
+      "employersCount": 3
     },
     {
       "qid": "Q4720526",

@@ -9,9 +9,9 @@
     "film producer",
     "journalist",
     "university teacher",
-    "entrepreneur",
     "political scientist",
     "historian",
+    "entrepreneur",
     "businessperson",
     "writer"
   ],
@@ -19,9 +19,9 @@
     "Sidwell Friends School",
     "Robert F. Wagner Graduate School of Public Service",
     "University College, Oxford",
-    "Stanford University",
     "Mann Arts and Science Magnet Middle School",
-    "Columbia University Mailman School of Public Health"
+    "Columbia University Mailman School of Public Health",
+    "Stanford University"
   ],
   "employers": [
     {
@@ -33,6 +33,11 @@
       "company": "McKinsey & Company",
       "start": "2003-01-01",
       "end": "2006-01-01"
+    },
+    {
+      "company": "Avenue Capital Group",
+      "start": "2006-01-01",
+      "end": null
     },
     {
       "company": "Expedia Group",
@@ -47,11 +52,6 @@
     {
       "company": "New York University",
       "start": "2010-01-01",
-      "end": null
-    },
-    {
-      "company": "Avenue Capital Group",
-      "start": "2006-01-01",
       "end": null
     },
     {

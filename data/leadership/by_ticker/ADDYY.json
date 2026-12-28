@@ -1,6 +1,6 @@
 {
   "ticker": "ADDYY",
-  "fetchedAt": "2026-12-21T11:33:03.483409Z",
+  "fetchedAt": "2026-12-28T12:50:29.965285Z",
   "people": [
     {
       "qid": "Q370191",
@@ -51,8 +51,8 @@
         "birthPlace": "Herzogenaurach",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adi%20dassler%20young.jpg",
         "occupations": [
-          "fashion designer",
           "entrepreneur",
+          "fashion designer",
           "politician"
         ],
         "education": [],
