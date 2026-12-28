@@ -1,6 +1,6 @@
 {
   "ticker": "HP",
-  "fetchedAt": "2026-12-21T12:57:47.870450Z",
+  "fetchedAt": "2026-12-28T13:55:12.357929Z",
   "people": [
     {
       "qid": "Q73185799",
@@ -40,8 +40,8 @@
           "businessperson"
         ],
         "education": [
-          "The Wharton School",
-          "Stanford University"
+          "Stanford University",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []
@@ -177,8 +177,8 @@
           "banker"
         ],
         "education": [
-          "Harvard University",
-          "Radcliffe College"
+          "Radcliffe College",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -314,8 +314,8 @@
         "birthPlace": "Mumbai",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Subra%20Suresh%2C%20Director%20of%20the%20National%20Science%20Foundation.jpg",
         "occupations": [
-          "engineer",
-          "university teacher"
+          "university teacher",
+          "engineer"
         ],
         "education": [
           "Iowa State University",
@@ -360,8 +360,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David-Packard-DepSecDef.jpg",
         "occupations": [
           "engineer",
-          "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "entrepreneur"
         ],
         "education": [
           "Stanford University",

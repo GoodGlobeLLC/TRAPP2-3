@@ -1,6 +1,6 @@
 {
   "ticker": "MGM",
-  "fetchedAt": "2026-12-21T12:57:47.882810Z",
+  "fetchedAt": "2026-12-28T13:55:12.447627Z",
   "people": [
     {
       "qid": "Q1373662",
@@ -14,9 +14,9 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marcus%20Loew.jpg",
         "occupations": [
+          "entrepreneur",
           "film producer",
-          "impresario",
-          "entrepreneur"
+          "impresario"
         ],
         "education": [],
         "employers": [

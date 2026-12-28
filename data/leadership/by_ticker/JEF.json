@@ -1,6 +1,6 @@
 {
   "ticker": "JEF",
-  "fetchedAt": "2026-12-21T12:57:47.874809Z",
+  "fetchedAt": "2026-12-28T13:55:12.361504Z",
   "people": [
     {
       "qid": "Q7323856",
@@ -14,9 +14,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
+          "chief executive officer",
           "investment banker",
-          "financier",
-          "chief executive officer"
+          "financier"
         ],
         "education": [
           "Stanford University",

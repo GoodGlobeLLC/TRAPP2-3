@@ -1,6 +1,6 @@
 {
   "ticker": "HEIA",
-  "fetchedAt": "2026-12-21T12:57:47.869394Z",
+  "fetchedAt": "2026-12-28T13:55:12.357089Z",
   "people": [
     {
       "qid": "Q4457610",
@@ -21,6 +21,11 @@
         ],
         "employers": [
           {
+            "company": "Mondelez International",
+            "start": "2010-01-01",
+            "end": null
+          },
+          {
             "company": "Vodafone",
             "start": "2020-01-01",
             "end": null
@@ -29,11 +34,6 @@
             "company": "Heineken International",
             "start": "2005-01-01",
             "end": "2020-01-01"
-          },
-          {
-            "company": "Mondelez International",
-            "start": "2010-01-01",
-            "end": null
           }
         ],
         "positions": [
@@ -58,9 +58,9 @@
         "birthPlace": "Amsterdam",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Freddy%20Heineken%201987.jpg",
         "occupations": [
-          "businessperson",
+          "entrepreneur",
           "stockbroker",
-          "entrepreneur"
+          "businessperson"
         ],
         "education": [],
         "employers": [
@@ -94,8 +94,8 @@
         "occupations": [
           "collector",
           "brewer",
-          "merchant",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [],
         "employers": [
