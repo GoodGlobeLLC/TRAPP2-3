@@ -1,7 +1,7 @@
 {
   "ticker": "SYM",
   "qid": "Q534944",
-  "fetchedAt": "2026-10-01T08:41:48.884061Z",
+  "fetchedAt": "2027-01-01T09:48:08.740396Z",
   "source": "wikidata",
   "name": "SYM",
   "description": "Motorcycle company",
@@ -19,5 +19,9 @@
       "name": "motorcycle"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "Taiwan"
+    }
+  ]
 }

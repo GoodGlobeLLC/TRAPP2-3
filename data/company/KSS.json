@@ -1,23 +1,35 @@
 {
   "ticker": "KSS",
-  "qid": "Q3544337",
-  "fetchedAt": "2026-10-01T08:26:41.195711Z",
+  "qid": "Q108171406",
+  "fetchedAt": "2027-01-01T09:30:24.311307Z",
   "source": "wikidata",
-  "name": "KSS",
-  "description": "Japanese company",
-  "website": null,
+  "name": "KSS Energia",
+  "description": "energy company in Finland",
+  "website": "https://kssenergia.fi/",
   "isin": null,
-  "inception": null,
+  "inception": "1992-01-01",
   "employees": null,
-  "industry": "video game industry",
-  "headquarters": null,
+  "industry": "energy industry",
+  "headquarters": "Kouvola",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [
+  "products": [],
+  "countries": [
     {
-      "name": "anime"
+      "name": "Valkeala"
+    },
+    {
+      "name": "Kuusankoski"
+    },
+    {
+      "name": "Iitti"
+    },
+    {
+      "name": "Anjala"
+    },
+    {
+      "name": "Kouvola"
     }
-  ],
-  "countries": []
+  ]
 }

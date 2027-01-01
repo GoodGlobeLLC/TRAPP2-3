@@ -1,7 +1,7 @@
 {
   "ticker": "BIRK",
   "qid": "Q648458",
-  "fetchedAt": "2026-12-01T18:52:30.049240Z",
+  "fetchedAt": "2027-01-01T09:14:21.955588Z",
   "source": "wikidata",
   "name": "Birkenstock",
   "description": "German shoe manufacturer",
@@ -28,5 +28,9 @@
       "name": "footwear"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

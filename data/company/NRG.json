@@ -1,7 +1,7 @@
 {
   "ticker": "NRG",
   "qid": "Q6955139",
-  "fetchedAt": "2026-10-01T08:32:35.085034Z",
+  "fetchedAt": "2027-01-01T09:38:00.584717Z",
   "source": "wikidata",
   "name": "NRG Energy",
   "description": "American energy company",
@@ -15,5 +15,9 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

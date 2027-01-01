@@ -1,7 +1,7 @@
 {
   "ticker": "FND",
   "qid": "Q56280964",
-  "fetchedAt": "2026-11-01T09:05:53.287145Z",
+  "fetchedAt": "2027-01-01T09:21:05.518848Z",
   "source": "wikidata",
   "name": "Floor & Decor",
   "description": "home improvement store focused on flooring based in the US",
@@ -15,5 +15,9 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

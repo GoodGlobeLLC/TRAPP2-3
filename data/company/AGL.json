@@ -1,7 +1,7 @@
 {
   "ticker": "AGL",
   "qid": "Q292374",
-  "fetchedAt": "2026-12-01T18:35:58.284381Z",
+  "fetchedAt": "2027-01-01T09:10:48.220389Z",
   "source": "wikidata",
   "name": "AGL Energy",
   "description": "Australian energy utilities company",
@@ -15,5 +15,9 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Australia"
+    }
+  ]
 }

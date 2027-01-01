@@ -1,7 +1,7 @@
 {
   "ticker": "SIG",
   "qid": "Q7512351",
-  "fetchedAt": "2026-10-01T08:39:44.335875Z",
+  "fetchedAt": "2027-01-01T09:46:06.143302Z",
   "source": "wikidata",
   "name": "Sigma Healthcare Limited",
   "description": "Australian business",
@@ -9,7 +9,7 @@
   "isin": "AU000000SIG5",
   "inception": "1912-01-01",
   "employees": null,
-  "industry": "retail",
+  "industry": "pharmaceutical industry",
   "headquarters": null,
   "executives": [],
   "board": [],

@@ -1,7 +1,19 @@
 {
   "ticker": "OKUR",
-  "fetchedAt": "2026-10-01T08:33:31.863074Z",
+  "qid": "Q93589992",
+  "fetchedAt": "2027-01-01T09:38:52.677926Z",
   "source": "wikidata",
-  "_noEntity": true,
-  "name": null
+  "name": "Okuruto Noboru",
+  "description": "Japanese animation studio",
+  "website": "https://okurutonoboru.co.jp/",
+  "isin": null,
+  "inception": "2017-12-01",
+  "employees": null,
+  "industry": "anime industry",
+  "headquarters": "Tokyo",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
 }

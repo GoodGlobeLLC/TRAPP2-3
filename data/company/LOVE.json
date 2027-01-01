@@ -1,7 +1,7 @@
 {
   "ticker": "LOVE",
   "qid": "Q6690181",
-  "fetchedAt": "2026-10-01T08:28:24.155603Z",
+  "fetchedAt": "2027-01-01T09:33:02.072251Z",
   "source": "wikidata",
   "name": "LoveSac",
   "description": "American furniture retailer",
@@ -19,5 +19,9 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

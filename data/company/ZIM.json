@@ -1,7 +1,7 @@
 {
   "ticker": "ZIM",
   "qid": "Q2630674",
-  "fetchedAt": "2026-10-01T08:47:49.820523Z",
+  "fetchedAt": "2027-01-01T09:53:55.201031Z",
   "source": "wikidata",
   "name": "Malyshev Factory",
   "description": "heavy equipment and defense manufacturer in Kharkiv, Ukraine",
@@ -9,17 +9,17 @@
   "isin": null,
   "inception": "1895-01-01",
   "employees": null,
-  "industry": "weapons industry",
+  "industry": "arms industry",
   "headquarters": "Kharkiv",
   "executives": [],
   "board": [],
   "founders": [],
   "products": [
     {
-      "name": "diesel engine"
+      "name": "tank"
     },
     {
-      "name": "tank"
+      "name": "diesel engine"
     }
   ],
   "countries": []

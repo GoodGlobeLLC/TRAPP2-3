@@ -1,7 +1,7 @@
 {
   "ticker": "ULTA",
   "qid": "Q7880076",
-  "fetchedAt": "2026-10-01T08:42:53.534276Z",
+  "fetchedAt": "2027-01-01T09:49:06.530222Z",
   "source": "wikidata",
   "name": "Ulta Beauty",
   "description": "American chain of beauty stores",
@@ -11,9 +11,18 @@
   "employees": null,
   "industry": "cosmetics industry",
   "headquarters": "Bolingbrook",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Kecia Steelman",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

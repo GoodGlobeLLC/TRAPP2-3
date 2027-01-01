@@ -1,7 +1,7 @@
 {
   "ticker": "ANF",
   "qid": "Q319344",
-  "fetchedAt": "2026-12-01T18:43:03.451124Z",
+  "fetchedAt": "2027-01-01T09:12:10.394113Z",
   "source": "wikidata",
   "name": "Abercrombie & Fitch",
   "description": "American fashion retailer",
@@ -22,5 +22,60 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Kuwait"
+    },
+    {
+      "name": "metropolitan France"
+    },
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "Kingdom of the Netherlands"
+    },
+    {
+      "name": "United Arab Emirates"
+    },
+    {
+      "name": "Saudi Arabia"
+    },
+    {
+      "name": "Qatar"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "Spain"
+    },
+    {
+      "name": "People's Republic of China"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "Republic of Ireland"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "Italy"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Belgium"
+    },
+    {
+      "name": "Canada"
+    },
+    {
+      "name": "Japan"
+    }
+  ]
 }

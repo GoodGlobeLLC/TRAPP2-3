@@ -1,7 +1,7 @@
 {
   "ticker": "PNR",
   "qid": "Q1637464",
-  "fetchedAt": "2026-10-01T08:36:51.046223Z",
+  "fetchedAt": "2027-01-01T09:42:26.192420Z",
   "source": "wikidata",
   "name": "Philippine National Railways",
   "description": "government-owned rail transport company in the Philippines",
@@ -15,5 +15,9 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Philippines"
+    }
+  ]
 }

@@ -1,15 +1,15 @@
 {
   "ticker": "HEIA",
   "qid": "Q180855",
-  "fetchedAt": "2026-11-01T09:17:02.174976Z",
+  "fetchedAt": "2027-01-01T09:25:25.350707Z",
   "source": "wikidata",
   "name": "Heineken International",
   "description": "Dutch beer company",
   "website": "https://www.heinekeninternational.com",
   "isin": "NL0000009165",
-  "inception": "1864-07-12",
+  "inception": "1864-02-15",
   "employees": null,
-  "industry": "brewing industry",
+  "industry": "manufacture of beer",
   "headquarters": "Amsterdam",
   "executives": [
     {

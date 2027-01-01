@@ -1,7 +1,7 @@
 {
   "ticker": "X",
   "qid": "Q72539",
-  "fetchedAt": "2026-10-01T08:46:33.174257Z",
+  "fetchedAt": "2027-01-01T09:52:12.482635Z",
   "source": "wikidata",
   "name": "U.S. Steel",
   "description": "US steel-producing company",
@@ -54,5 +54,12 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Alabama"
+    },
+    {
+      "name": "United States"
+    }
+  ]
 }

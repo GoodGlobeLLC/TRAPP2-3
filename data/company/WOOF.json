@@ -1,7 +1,7 @@
 {
   "ticker": "WOOF",
   "qid": "Q7906620",
-  "fetchedAt": "2026-10-01T08:44:38.556427Z",
+  "fetchedAt": "2027-01-01T09:50:57.939894Z",
   "source": "wikidata",
   "name": "VCA Animal Hospitals",
   "description": "veterinary clinic chain in the United States",
@@ -15,5 +15,12 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

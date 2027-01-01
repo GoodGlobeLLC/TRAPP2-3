@@ -1,7 +1,7 @@
 {
   "ticker": "PFPT",
   "qid": "Q4047452",
-  "fetchedAt": "2026-10-01T08:35:25.773621Z",
+  "fetchedAt": "2027-01-01T09:40:52.124199Z",
   "source": "wikidata",
   "name": "Proofpoint, Inc.",
   "description": "Cybersecurity Firm",
@@ -10,7 +10,7 @@
   "inception": "2002-01-01",
   "employees": null,
   "industry": "computer security",
-  "headquarters": "Denver",
+  "headquarters": "Sunnyvale",
   "executives": [],
   "board": [],
   "founders": [],

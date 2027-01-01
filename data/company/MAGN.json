@@ -1,7 +1,7 @@
 {
   "ticker": "MAGN",
   "qid": "Q1884500",
-  "fetchedAt": "2026-10-01T08:29:24.314983Z",
+  "fetchedAt": "2027-01-01T09:34:23.780349Z",
   "source": "wikidata",
   "name": "Magnitogorsk Iron and Steel Works",
   "description": "one of Russia's largest steel companies",
@@ -16,16 +16,16 @@
   "founders": [],
   "products": [
     {
-      "name": "cast iron"
-    },
-    {
-      "name": "iron ore"
-    },
-    {
       "name": "m\u00f6ller"
     },
     {
       "name": "roll bender"
+    },
+    {
+      "name": "cast iron"
+    },
+    {
+      "name": "iron ore"
     },
     {
       "name": "steel"

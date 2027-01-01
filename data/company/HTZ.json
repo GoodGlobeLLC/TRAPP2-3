@@ -1,15 +1,15 @@
 {
   "ticker": "HTZ",
-  "qid": "Q95205133",
-  "fetchedAt": "2026-11-01T09:19:36.873945Z",
+  "qid": "Q18349283",
+  "fetchedAt": "2027-01-01T09:26:55.577998Z",
   "source": "wikidata",
-  "name": "Hertz Global Holdings",
-  "description": "US holding company",
-  "website": null,
-  "isin": "US42805T1051",
-  "inception": "2015-01-01",
-  "employees": 38000,
-  "industry": "tourism industry",
+  "name": "Hertz Car Sales",
+  "description": "American car dealership chain handling the transactions and sales of Hertz rental fleet in both business-to-business and business-to-consumer markets",
+  "website": "https://www.hertzcarsales.com/",
+  "isin": null,
+  "inception": "1977-01-01",
+  "employees": null,
+  "industry": "car dealership",
   "headquarters": "Estero",
   "executives": [
     {
@@ -17,17 +17,12 @@
       "role": "Chief Executive Officer"
     }
   ],
-  "board": [
-    {
-      "name": "Daniel A. Ninivaggi",
-      "role": "Board Member"
-    },
-    {
-      "name": "Kathryn V. Marinello",
-      "role": "Board Member"
-    }
-  ],
+  "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

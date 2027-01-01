@@ -1,7 +1,7 @@
 {
   "ticker": "PLCE",
   "qid": "Q3520257",
-  "fetchedAt": "2026-10-01T08:36:33.620079Z",
+  "fetchedAt": "2027-01-01T09:42:07.536079Z",
   "source": "wikidata",
   "name": "The Children's Place",
   "description": "retailer of children's apparel and accessories",
@@ -19,5 +19,15 @@
       "name": "clothing"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "Israel"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

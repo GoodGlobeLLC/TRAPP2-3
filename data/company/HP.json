@@ -1,132 +1,79 @@
 {
   "ticker": "HP",
-  "qid": "Q80978",
-  "fetchedAt": "2026-11-01T09:18:06.194935Z",
+  "qid": "Q19923099",
+  "fetchedAt": "2027-01-01T09:25:50.951859Z",
   "source": "wikidata",
-  "name": "Hewlett-Packard",
+  "name": "Hewlett Packard Enterprise",
   "description": "American information technology company",
-  "website": "https://www.hp.com/",
-  "isin": "US40434L1052",
-  "inception": "1939-07-02",
-  "employees": 48000,
+  "website": "https://www.hpe.com/",
+  "isin": "US42824C1099",
+  "inception": "2015-11-01",
+  "employees": 60000,
   "industry": "computer hardware industry",
-  "headquarters": "Palo Alto",
+  "headquarters": "Spring",
   "executives": [
     {
-      "name": "Enrique Lores",
+      "name": "Antonio Neri",
       "role": "Chief Executive Officer"
     }
   ],
   "board": [
     {
-      "name": "Stacy Brown-Philpot",
+      "name": "Gary Reiner",
       "role": "Board Member"
     },
     {
-      "name": "Stephanie A. Burns",
+      "name": "Ann Livermore",
       "role": "Board Member"
     },
     {
-      "name": "Rick Clemmer",
+      "name": "Patricia Russo",
       "role": "Board Member"
     },
     {
-      "name": "Bruce Broussard",
+      "name": "Ray Ozzie",
       "role": "Board Member"
     },
     {
-      "name": "Robert Bennett",
+      "name": "Antonio Neri",
       "role": "Board Member"
     },
     {
-      "name": "Jami Miscik",
+      "name": "Lip-Bu Tan",
       "role": "Board Member"
     },
     {
-      "name": "A\u00edda \u00c1lvarez",
+      "name": "Raymond J. Lane",
       "role": "Board Member"
     },
     {
-      "name": "Mary Anne Citrino",
-      "role": "Board Member"
-    },
-    {
-      "name": "Chip Bergh",
-      "role": "Board Member"
-    },
-    {
-      "name": "Shumeet Banerji",
-      "role": "Board Member"
-    },
-    {
-      "name": "Kim Rucker",
-      "role": "Board Member"
-    },
-    {
-      "name": "Enrique Lores",
-      "role": "Board Member"
-    },
-    {
-      "name": "Subra Suresh",
+      "name": "Pamela Carter",
       "role": "Board Member"
     }
   ],
   "founders": [
     {
-      "name": "David Packard"
-    },
-    {
-      "name": "Bill Hewlett"
+      "name": "Hewlett-Packard"
     }
   ],
   "products": [
     {
-      "name": "tablet computer"
+      "name": "cloud computing"
     },
     {
-      "name": "image scanner"
+      "name": "storage area network"
     },
     {
-      "name": "computer storage media"
+      "name": "supercomputer"
+    },
+    {
+      "name": "network-attached storage"
+    },
+    {
+      "name": "server computer"
     },
     {
       "name": "networking hardware"
-    },
-    {
-      "name": "systems integrator"
-    },
-    {
-      "name": "pocket computer"
-    },
-    {
-      "name": "server"
-    },
-    {
-      "name": "digital camera"
-    },
-    {
-      "name": "smartphone"
-    },
-    {
-      "name": "mobile phone"
-    },
-    {
-      "name": "personal computer"
-    },
-    {
-      "name": "software"
-    },
-    {
-      "name": "computer hardware"
-    },
-    {
-      "name": "laptop"
-    },
-    {
-      "name": "printer"
-    },
-    {
-      "name": "computer"
     }
   ],
   "countries": []

@@ -1,19 +1,23 @@
 {
   "ticker": "LAC",
-  "qid": "Q913250",
-  "fetchedAt": "2026-10-01T08:26:48.714410Z",
+  "qid": "Q124655501",
+  "fetchedAt": "2027-01-01T09:30:44.734348Z",
   "source": "wikidata",
-  "name": "Library and Archives Canada",
-  "description": "national library and archives of Canada",
-  "website": "https://www.canada.ca/fr/bibliotheque-archives.html",
-  "isin": null,
-  "inception": "2004-05-21",
+  "name": "Lithium Americas",
+  "description": "Canadian mining company",
+  "website": "https://www.lithiumamericas.com/",
+  "isin": "CA53681J1030",
+  "inception": "2023-10-03",
   "employees": null,
-  "industry": "education",
-  "headquarters": "Ottawa",
+  "industry": "mining",
+  "headquarters": "Vancouver",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "lithium carbonate"
+    }
+  ],
   "countries": []
 }

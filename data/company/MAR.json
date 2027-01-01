@@ -1,33 +1,19 @@
 {
   "ticker": "MAR",
-  "qid": "Q1141173",
-  "fetchedAt": "2026-10-01T08:29:46.611455Z",
+  "qid": "Q503415",
+  "fetchedAt": "2027-01-01T09:34:48.650273Z",
   "source": "wikidata",
-  "name": "Marriott International",
-  "description": "international hospitality company in Bethesda, Maryland, United States",
-  "website": "https://www.marriott.com.cn/",
-  "isin": "US5719032022",
-  "inception": "1993-10-08",
-  "employees": null,
-  "industry": "tourism industry",
-  "headquarters": "Bethesda",
+  "name": "University of Maryland",
+  "description": "public research university in the city of College Park in Prince George's County, Maryland, USA",
+  "website": "https://umd.edu",
+  "isin": null,
+  "inception": "1856-01-01",
+  "employees": 10000,
+  "industry": null,
+  "headquarters": "College Park",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "J. Willard Marriott"
-    }
-  ],
-  "products": [
-    {
-      "name": "resort"
-    },
-    {
-      "name": "franchising"
-    },
-    {
-      "name": "hotel"
-    }
-  ],
+  "founders": [],
+  "products": [],
   "countries": []
 }

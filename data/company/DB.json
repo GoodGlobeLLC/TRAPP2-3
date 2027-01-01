@@ -1,7 +1,7 @@
 {
   "ticker": "DB",
   "qid": "Q9322",
-  "fetchedAt": "2026-12-01T19:08:45.318549Z",
+  "fetchedAt": "2027-01-01T09:18:21.661142Z",
   "source": "wikidata",
   "name": "Deutsche Bahn",
   "description": "German logistics company",
@@ -36,5 +36,9 @@
       "name": "rail transport"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "Germany"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "ADDYY",
   "qid": "Q3895",
-  "fetchedAt": "2026-12-01T18:31:12.218427Z",
+  "fetchedAt": "2027-01-01T09:10:03.925662Z",
   "source": "wikidata",
   "name": "Adidas AG",
   "description": "German multinational corporation",
@@ -25,16 +25,16 @@
   ],
   "products": [
     {
-      "name": "personal care product"
+      "name": "sportswear"
+    },
+    {
+      "name": "footwear"
     },
     {
       "name": "sports equipment"
     },
     {
-      "name": "sportswear"
-    },
-    {
-      "name": "footwear"
+      "name": "personal care product"
     }
   ],
   "countries": []

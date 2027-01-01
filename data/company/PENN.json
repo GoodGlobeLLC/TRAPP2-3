@@ -1,7 +1,7 @@
 {
   "ticker": "PENN",
   "qid": "Q49117",
-  "fetchedAt": "2026-10-01T08:35:22.755279Z",
+  "fetchedAt": "2027-01-01T09:40:47.812745Z",
   "source": "wikidata",
   "name": "University of Pennsylvania",
   "description": "private research university in Philadelphia, Pennsylvania, United States",
@@ -33,13 +33,13 @@
       "name": "Benjamin Franklin"
     },
     {
+      "name": "James Logan"
+    },
+    {
       "name": "Phineas Bond"
     },
     {
       "name": "John Inglis"
-    },
-    {
-      "name": "James Logan"
     }
   ],
   "products": [],

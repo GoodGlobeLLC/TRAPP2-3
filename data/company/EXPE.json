@@ -1,7 +1,7 @@
 {
   "ticker": "EXPE",
   "qid": "Q8085893",
-  "fetchedAt": "2026-11-01T09:04:15.660544Z",
+  "fetchedAt": "2027-01-01T09:20:27.098118Z",
   "source": "wikidata",
   "name": "Expedia Group",
   "description": "American-based parent company to several global online travel brands",
@@ -23,6 +23,14 @@
   ],
   "board": [
     {
+      "name": "Dara Khosrowshahi",
+      "role": "Board Member"
+    },
+    {
+      "name": "Prince Alexander von F\u00fcrstenberg",
+      "role": "Board Member"
+    },
+    {
       "name": "Henrique Dubugras",
       "role": "Board Member"
     },
@@ -40,14 +48,6 @@
     },
     {
       "name": "Alexandr Wang",
-      "role": "Board Member"
-    },
-    {
-      "name": "Dara Khosrowshahi",
-      "role": "Board Member"
-    },
-    {
-      "name": "Prince Alexander von F\u00fcrstenberg",
       "role": "Board Member"
     },
     {
